@@ -10,6 +10,7 @@
 - typelevel/cats-effect:series/3.x
 - typelevel/cats-mtl
 - typelevel/cats-parse
+- typelevel/cats-retry
 - typelevel/cats-tagless
 - typelevel/cats-testkit-scalatest
 - typelevel/cats-time
